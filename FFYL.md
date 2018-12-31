@@ -42,7 +42,9 @@
 
 如果发现打不开或者被跳转的情况
 
-请及时发送邮件去theinternetfollower@gmail.com， 请发送"**发我发发娱乐域名**"为邮件内容的关键词。
+请及时发送邮件去theinternetfollower@gmail.com， 请发送"**发我发发娱乐域名**"为邮件主题。
+
+QQ号
 
 如最新网址失效请使用免费翻墙工具访问本站永久网址 https://www.fafa678.com
 
