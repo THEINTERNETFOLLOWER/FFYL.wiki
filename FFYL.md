@@ -10,10 +10,6 @@
 
 2. https://www.fafa678.com
 
-3. https://www.fafa77.com
-
-4. https://www.fafa005.com
-
 电脑端(旧站)
 
 1. https://www.fafa002.com
@@ -25,10 +21,6 @@
 1. https://m.fafa22.com
 
 2. https://m.fafa678.com
-
-3. https://m.fafa77.com
-
-4. https://m.fafa005.com
 
 手机端(旧站)
 
