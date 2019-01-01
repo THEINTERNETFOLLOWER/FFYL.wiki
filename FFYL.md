@@ -4,28 +4,19 @@
 
 ![](https://www.fafa22.com/static/img/logo1.1a81b08.png)
 
-电脑端(新站)
+电脑端
 
 1. https://www.fafa22.com
 
 2. https://www.fafa678.com
 
-电脑端(旧站)
-
-1. https://www.fafa002.com
-
 ***
 
-手机端(新站)
+手机端
 
 1. https://m.fafa22.com
 
 2. https://m.fafa678.com
-
-手机端(旧站)
-
-1. https://m.fafa.one
-
 
 ***
 
