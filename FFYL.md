@@ -27,11 +27,11 @@
 
 ### 国外邮箱
 
-请及时发送邮件去theinternetfollower@gmail.com， 请发送"**发我发发娱乐域名**"为邮件主题。
+请及时发送邮件去theinternetfollower@gmail.com， 请发送"**给我发发域名**"为邮件主题。
 
 ### QQ邮箱
 
-请及时发送邮件去internetfollower@qq.com， 请发送"**发我发发娱乐域名**"为邮件主题。
+请及时发送邮件去internetfollower@qq.com， 请发送"**给我发发域名**"为邮件主题。
 
 ***
 
