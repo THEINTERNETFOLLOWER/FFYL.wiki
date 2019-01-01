@@ -27,14 +27,14 @@
 
 ### 国外邮箱
 
-请及时发送邮件去theinternetfollower@gmail.com， 请发送"**发我发发娱乐域名**"为邮件主题。(如查找不到自动回复邮件，可能邮件会存在垃圾邮件内)
+请及时发送邮件去theinternetfollower@gmail.com， 请发送"**发我发发娱乐域名**"为邮件主题。
 
 ### QQ邮箱
 
-请及时发送邮件去internetfollower@qq.com， 请发送"**发我发发娱乐域名**"为邮件主题。(如查找不到自动回复邮件，可能邮件会存在垃圾邮件内)
+请及时发送邮件去internetfollower@qq.com， 请发送"**发我发发娱乐域名**"为邮件主题。
 
 ***
 
 如最新网址失效请使用免费翻墙工具访问本站永久网址 https://www.fafa678.com
 
-
+访问页面是，请尝试填写"https"
